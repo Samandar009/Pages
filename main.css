@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  text-align: center;
+}
+h1 {
+  font-family: sans-serif;
+  font-weight: 600;
+  font-size: 33px;
+  text-align: center;
+}
+.p2 {
+  color: #6f7079;
+  font-size: 13px;
+}
+input {
+  width: 441px;
+  height: 44px;
+  gap: 8px;
+  border-radius: 10px;
+  border-width: 1px;
+  border: 1px solid var(--Line-Generic-Active, #0000004d);
+  padding: 0 12px;
+}
+input::placeholder {
+  font-weight: 400;
+  font-size: 15px;
+}
+.zabil {
+  display: flex;
+  align-items: center;
+  gap: 175px;
+  text-align: center;
+  justify-content: center;
+}
+.chek {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.btn1 {
+  width: 92px;
+  height: 44px;
+  color: #fff;
+  border-radius: 10px;
+  border: none;
+  background: #009933;
+  margin-top: 40px;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+.btn1:active {
+  transform: scale(0.9);
+}
+.login {
+  margin-top: 200px;
+}
+.a1 {
+  text-decoration: none;
+  color: #009933;
+}
+span {
+  color: #009933;
+}
+.pp {
+  margin-left: -275px;
+}
+.a2 {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.pp1 {
+  margin-left: -397px;
+}
+.btn2 {
+  width: 127px;
+  height: 44px;
+  gap: 12px;
+  border-radius: 10px;
+  background-color: #009933;
+  color: #fff;
+  border: none;
+}
+.div1{
+  display: flex;
+  align-items:start;
+  gap: 10px;
+  justify-content: center;
+  margin-left: -44px;
+}
+.t{
+  margin-left: -400px;
+}
+.tt{
+  margin-left: -325px;
+}
+.ttt{
+  margin-left: -405px;
+}
